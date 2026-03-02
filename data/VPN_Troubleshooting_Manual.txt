@@ -1,0 +1,26 @@
+VPN CONNECTION TROUBLESHOOTING GUIDE
+
+1.  VPN Not Connecting If the VPN client fails to connect:
+
+-   Ensure internet connection is active.
+-   Restart router or switch network.
+-   Verify username and password.
+-   Approve multi-factor authentication (MFA).
+-   Update VPN client to latest version.
+-   Restart system and reconnect.
+
+Error Code 809: - Firewall may be blocking connection. - Ensure ports
+443 and 500 are open. - Contact IT if issue persists.
+
+2.  VPN Disconnecting Frequently
+
+-   Check internet stability.
+-   Update VPN software.
+-   Disable third-party firewall for testing.
+
+3.  VPN Authentication Failure
+
+-   Reset domain password.
+-   Check Caps Lock.
+-   Ensure account is not locked.
+-   Contact IT Helpdesk if required.

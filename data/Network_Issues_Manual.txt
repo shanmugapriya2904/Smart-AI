@@ -1,0 +1,15 @@
+CORPORATE NETWORK TROUBLESHOOTING
+
+1.  No Internet Access
+
+-   Check Ethernet cable.
+-   Restart router.
+-   Run: ipconfig /release
+-   Run: ipconfig /renew
+-   Run: ipconfig /flushdns
+
+2.  Slow Network Speed
+
+-   Close unused applications.
+-   Disconnect VPN if not required.
+-   Restart system.

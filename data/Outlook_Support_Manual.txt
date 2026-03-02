@@ -1,0 +1,20 @@
+OUTLOOK APPLICATION SUPPORT GUIDE
+
+1.  Outlook Not Opening
+
+-   Restart computer.
+-   Open in Safe Mode (outlook.exe /safe).
+-   Disable add-ins.
+-   Repair Office installation.
+
+2.  Emails Not Syncing
+
+-   Check internet connection.
+-   Clear mailbox space.
+-   Recreate Outlook profile.
+
+3.  Outlook Crashing
+
+-   Update Microsoft Office.
+-   Disable unnecessary add-ins.
+-   Run Office repair tool.

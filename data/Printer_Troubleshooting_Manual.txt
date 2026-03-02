@@ -1,0 +1,22 @@
+PRINTER SUPPORT MANUAL
+
+1.  Printer Showing Offline
+
+-   Check power connection.
+-   Ensure network connectivity.
+-   Restart printer.
+-   Restart Print Spooler service.
+-   Remove and re-add printer if needed.
+
+2.  Paper Jam Error
+
+-   Turn off printer.
+-   Open rear panel.
+-   Remove stuck paper carefully.
+-   Restart printer.
+
+3.  Printer Not Printing
+
+-   Install latest drivers.
+-   Set printer as default.
+-   Clear print queue.
